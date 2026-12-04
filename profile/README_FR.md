@@ -17,9 +17,9 @@ Les trois séries de versions du dossier humain–IA restent distinctes : paquet
 - `interia-quality`, `interia-suite`, `interia-style` : outillage, intégration et présentation ; leur qualité logicielle ne valide pas les mathématiques du portefeuille.
 - `community` : cadre de discussion et collaboration ; les objectifs de recherche ne sont pas des résultats acquis.
 
-Site : https://www.couretunification.fr/  
-Publications : https://www.couretunification.fr/publications-et-depots/  
-Contact : https://www.couretunification.fr/contact/  
-Auteur : Alexandre Couret, chercheur indépendant, France. ORCID : https://orcid.org/0009-0000-8246-7146.
+Site : <https://www.couretunification.fr/>  
+Publications : <https://www.couretunification.fr/publications-et-depots/>  
+Contact : <https://www.couretunification.fr/contact/>  
+Auteur : Alexandre Couret, chercheur indépendant, France. ORCID : <https://orcid.org/0009-0000-8246-7146>.
 
 Les origines historiques et les travaux de Bernard Couret sont documentés séparément ; aucune reconstruction moderne ne lui est attribuée sans source. Aucun résultat de l’archive T1′–T4 n’est présenté comme une preuve de RH.
