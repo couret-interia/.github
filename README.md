@@ -4,9 +4,9 @@ Independent research initiative led by Alexandre Couret. Current publications di
 
 ## Current public reference packages
 
-- [Couret — finite verifications](https://github.com/alexcour/couret-finite-verifications) — v1.0.0 ; DOI [10.5281/zenodo.22978365](https://doi.org/10.5281/zenodo.22978365) ; [HAL](https://hal.science/hal-05766909).
-- [HOL-01: Exact finite monodromy certificate at p=7 for a Barning-Berggren congruence graph](https://github.com/alexcour/hol01-monodromy-p7) — v1.1.1 ; DOI [10.5281/zenodo.22978389](https://doi.org/10.5281/zenodo.22978389) ; [HAL](https://hal.science/hal-05766912).
-- [Qui répond des mathématiques produites par machine ? — public reproducibility package](https://github.com/alexcour/qui-repond-mathematiques-ia) — v1.1.0 ; DOI [10.5281/zenodo.23079572](https://doi.org/10.5281/zenodo.23079572) ; [HAL](https://hal.science/hal-05773424).
+- Couret — finite verifications — v1.0.0 · DOI [10.5281/zenodo.22978365](https://doi.org/10.5281/zenodo.22978365) · [HAL](https://hal.science/hal-05766909).
+- HOL-01: Exact finite monodromy certificate at p=7 for a Barning-Berggren congruence graph — v1.1.1 · DOI [10.5281/zenodo.22978389](https://doi.org/10.5281/zenodo.22978389) · [HAL](https://hal.science/hal-05766912).
+- Qui répond des mathématiques produites par machine ? — public reproducibility package — v1.1.0 · DOI [10.5281/zenodo.23079572](https://doi.org/10.5281/zenodo.23079572).
 
 The AI–mathematics case study has separate version series: package v1.1.0, manuscript v1.1.1 and frozen dataset v1.1.2. The manuscript is a working preprint, not peer reviewed.
 
