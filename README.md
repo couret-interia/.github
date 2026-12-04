@@ -17,10 +17,9 @@ The AI–mathematics case study has separate version series: package v1.1.0, man
 - `interia-quality`, `interia-suite`, `interia-style`: supporting software, integration and presentation. Tool quality does not prove the portfolio's mathematics.
 - `community`: discussion and collaboration. Research goals are not established results.
 
-- Website: <https://www.couretunification.fr/>
-- Publications: <https://www.couretunification.fr/publications-et-depots/>
-- Contact: <https://www.couretunification.fr/contact/>
-
+Website: <https://www.couretunification.fr/>  
+Publications: <https://www.couretunification.fr/publications-et-depots/>  
+Contact: <https://www.couretunification.fr/contact/>  
 Alexandre Couret, independent researcher, France. ORCID: <https://orcid.org/0009-0000-8246-7146>.
 
 The historical work of Bernard Couret is documented separately. Modern reconstructions must not be attributed to him without sources. No result in the T1′–T4 archive is presented as a proof of RH.
