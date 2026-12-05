@@ -12,10 +12,10 @@ The AI–mathematics case study has separate version series: package v1.1.0, man
 
 ## Repositories in this organisation
 
-- `rh-analytic-framework-t1t4`: historical archive. T1′–T4 does not establish RH; earlier proof/journal-ready descriptions are superseded as current status.
-- `interia-math-lab`: exploratory and historical experiments, without a validated universal λ invariant claim.
-- `interia-quality`, `interia-suite`, `interia-style`: supporting software, integration and presentation. Tool quality does not prove the portfolio's mathematics.
-- `community`: discussion and collaboration. Research goals are not established results.
+- Historical T1′–T4 archive and withdrawal notice. [Archive](https://couret-interia.github.io/rh-analytic-framework-t1t4/)
+- Math Lab experiments, finite computations and source files. [Math Lab](https://couret-interia.github.io/interia-math-lab/)
+- InterIA Quality releases, suite documentation and UI examples. [Quality releases](https://github.com/couret-interia/interia-quality/releases) · [Suite](https://github.com/couret-interia/interia-suite) · [Style demos](https://couret-interia.github.io/interia-style/)
+- Questions, ideas and collaboration. [Community discussions](https://github.com/couret-interia/community/discussions)
 
 Website: <https://www.couretunification.fr/>  
 Publications: <https://www.couretunification.fr/publications-et-depots/>  
