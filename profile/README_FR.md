@@ -12,10 +12,10 @@ Les trois séries de versions du dossier humain–IA restent distinctes : paquet
 
 ## Dépôts de cette organisation
 
-- `rh-analytic-framework-t1t4` : archive historique ; T1′–T4 ne démontre pas RH. Les anciens intitulés valorisants sont supersédés par le statut actuel.
-- `interia-math-lab` : expériences exploratoires et archives, sans revendication d’invariant λ universel validé.
-- `interia-quality`, `interia-suite`, `interia-style` : outillage, intégration et présentation ; leur qualité logicielle ne valide pas les mathématiques du portefeuille.
-- `community` : cadre de discussion et collaboration ; les objectifs de recherche ne sont pas des résultats acquis.
+- Archive historique T1′–T4 et avis de retrait. [Archive](https://couret-interia.github.io/rh-analytic-framework-t1t4/)
+- Expériences, calculs finis et fichiers sources du laboratoire. [Math Lab](https://couret-interia.github.io/interia-math-lab/)
+- Versions d’InterIA Quality, documentation de la suite et exemples d’interface. [Versions Quality](https://github.com/couret-interia/interia-quality/releases) · [Suite](https://github.com/couret-interia/interia-suite) · [Démos Style](https://couret-interia.github.io/interia-style/)
+- Questions, idées et contributions. [Discussions de la communauté](https://github.com/couret-interia/community/discussions)
 
 Site : <https://www.couretunification.fr/>  
 Publications : <https://www.couretunification.fr/publications-et-depots/>  
