@@ -1,6 +1,12 @@
 # InterIA — Mathematics, AI and reproducible research
 
-Independent research initiative led by Alexandre Couret. Current publications distinguish bounded mathematical results, finite computations, provenance and publication status. Software checks and public availability do not validate every claim in a research programme.
+InterIA is coordinated by Alexandre Couret, president of CONFIANCE. Current publications distinguish bounded mathematical results, finite computations, provenance and publication status. Software checks and public availability do not validate every claim in a research programme.
+
+## Scientific projects and engineering support
+
+CONFIANCE develops FCI Unified to investigate the reliability and verifiability of AI-assisted decisions. Mathematical questions give the tools demanding tests. New mathematical proposals from our own laboratory experiments are produced by AI systems. The human team frames the experiments, organises the checks and takes editorial responsibility. The Bernard Couret manuscripts and identified human contributions retain their attribution.
+
+CONFIANCE offers software engineering and AI experimentation at no charge for selected scientific projects. Scope, deliverables, data, confidentiality, rights and credit are agreed in writing. We welcome counterexamples, prior work and reproducible objections. [Engineering support for selected scientific projects](https://www.couretunification.fr/societe-confiance/#ingenierie-scientifique). [Start with a non-confidential written summary](https://www.couretunification.fr/contact/).
 
 ## Current public reference packages
 
@@ -20,6 +26,6 @@ The Zenodo v1.1.0 package contains software and reproducibility data. The workin
 Website: <https://www.couretunification.fr/>  
 Publications: <https://www.couretunification.fr/publications-et-depots/>  
 Contact: <https://www.couretunification.fr/contact/>  
-Alexandre Couret, independent researcher, France. ORCID: <https://orcid.org/0009-0000-8246-7146>.
+Alexandre Couret, president of CONFIANCE, France. ORCID: <https://orcid.org/0009-0000-8246-7146>.
 
 The historical work of Bernard Couret is documented separately. Modern reconstructions must not be attributed to him without sources. No result in the T1′–T4 archive is presented as a proof of RH.
